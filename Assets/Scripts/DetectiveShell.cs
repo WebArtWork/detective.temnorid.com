@@ -1,4 +1,5 @@
 using ITKamianets.Engine.Shell;
+using Temnorid.Shell;
 using UnityEngine;
 
 namespace Temnorid.Detective
@@ -19,7 +20,7 @@ namespace Temnorid.Detective
 		[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
 		static void Configure()
 		{
-			ShellConfig.Current = new ShellConfig
+			ShellConfig.Current = TemnoridShell.Configure(new ShellConfig
 			{
 				Title = "Temnorid Detective",
 				Tagline = "Two investigators, one village, one case",
@@ -36,7 +37,7 @@ namespace Temnorid.Detective
 					new ShellPlace(PlaceJournal, Loc.T("journal"), "Щ"),
 					new ShellPlace(PlaceBoard, Loc.T("board"), "Д"),
 				},
-			};
+			});
 		}
 	}
 }

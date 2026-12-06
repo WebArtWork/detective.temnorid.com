@@ -1,30 +1,31 @@
 {
-  "allowUnsafeCode": false,
-  "noEngineReferences": false,
-  "versionDefines": [],
-  "defineConstraints": [],
-  "name": "Temnorid.Detective",
-  "rootNamespace": "Temnorid.Detective",
-  "references": [
-    "ITKamianets.Engine.Core",
-    "ITKamianets.Engine.Input",
-    "ITKamianets.Engine.Save",
-    "Unity.InputSystem",
-    "UnityEngine.UI",
-    "ITKamianets.Engine.Feedback",
-    "ITKamianets.Engine.Graybox",
-    "ITKamianets.Engine.UI",
-    "ITKamianets.Engine.Synth",
-    "ITKamianets.Engine.FixedCamera",
-    "ITKamianets.Engine.Shell",
-    "ITKamianets.Engine.Net",
-    "ITKamianets.Engine.Update"
-  ],
-  "includePlatforms": [],
-  "excludePlatforms": [],
-  "overrideReferences": true,
-  "precompiledReferences": [
-    "Newtonsoft.Json.dll"
-  ],
-  "autoReferenced": true
+    "allowUnsafeCode": false,
+    "noEngineReferences": false,
+    "versionDefines": [],
+    "defineConstraints": [],
+    "name": "Temnorid.Detective",
+    "rootNamespace": "Temnorid.Detective",
+    "references": [
+        "ITKamianets.Engine.Core",
+        "ITKamianets.Engine.Input",
+        "ITKamianets.Engine.Save",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "ITKamianets.Engine.Feedback",
+        "ITKamianets.Engine.Graybox",
+        "ITKamianets.Engine.UI",
+        "ITKamianets.Engine.Synth",
+        "ITKamianets.Engine.FixedCamera",
+        "ITKamianets.Engine.Shell",
+        "ITKamianets.Engine.Net",
+        "ITKamianets.Engine.Update",
+        "Temnorid.Shell"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Newtonsoft.Json.dll"
+    ],
+    "autoReferenced": true
 }
